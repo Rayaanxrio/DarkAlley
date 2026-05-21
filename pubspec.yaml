@@ -1,0 +1,68 @@
+name: dark_alley
+description: "A cyberpunk platformer game built with Flame."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.24.0
+  flame_audio: ^2.11.0
+  flame_forge2d: ^0.19.0
+  google_generative_ai: ^0.4.4
+  shared_preferences: ^2.3.2
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - "assets/images/"
+    - "assets/images/Player Sprite/spritesheets/"
+    - "assets/images/Enemy Sprites/Zombie/spritesheets/"
+    - "assets/images/Enemy Sprites/Zombie/Zombie_1/"
+    - "assets/images/Enemy Sprites/Zombie/Zombie_2/"
+    - "assets/images/Enemy Sprites/Zombie/Zombie_3/"
+    - "assets/images/Enemy Sprites/Zombie/Zombie_4/"
+    - "assets/images/Enemy Sprites/Gangsters/spritesheets/"
+    - "assets/images/Enemy Sprites/Microwave/spritesheets/"
+    - "assets/images/Enemy Sprites/Microwave/"
+    - "assets/images/Bosses/Deamon_bose/01_demon_idle/"
+    - "assets/images/Bosses/Deamon_bose/02_demon_walk/"
+    - "assets/images/Bosses/Deamon_bose/03_demon_cleave/"
+    - "assets/images/Bosses/Deamon_bose/04_demon_take_hit/"
+    - "assets/images/Bosses/Deamon_bose/05_demon_death/"
+    - "assets/images/Bosses/mino_boss/animations/atk_1/"
+    - "assets/images/Bosses/mino_boss/animations/idle/"
+    - "assets/images/Bosses/mino_boss/animations/walk/"
+    - "assets/images/Bosses/mino_boss/bonus_mino_healthbar_UI/"
+    - "assets/images/parallax-industrial-web/parallax-industrial-web/Assets/Layers/"
+    - "assets/images/Blue Version/layered/"
+    - "assets/images/Old Version/layers/"
+    - "assets/images/The Dawn/Layers/"
+    - "assets/images/free-city-backgrounds-pixel-art/city 1/"
+    - "assets/images/free-city-backgrounds-pixel-art/city 2/"
+    - "assets/images/free-city-backgrounds-pixel-art/city 3/"
+    - "assets/images/free-city-backgrounds-pixel-art/city 4/"
+    - "assets/images/free-city-backgrounds-pixel-art/city 5/"
+    - "assets/images/free-city-backgrounds-pixel-art/city 6/"
+    - "assets/images/free-city-backgrounds-pixel-art/city 7/"
+    - "assets/images/free-city-backgrounds-pixel-art/city 8/"
+    - "assets/images/Free-Homeless-Character-Sprite-Sheets-Pixel-Art/Homeless_1/"
+    - "assets/images/Free-Homeless-Character-Sprite-Sheets-Pixel-Art/Homeless_2/"
+    - "assets/images/Free-Homeless-Character-Sprite-Sheets-Pixel-Art/Homeless_3/"
+    - "assets/audio/"
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/dark_alley_icon.png"
+  remove_alpha_ios: true

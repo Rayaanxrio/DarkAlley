@@ -1,0 +1,13 @@
+{
+  "name": "dark-alley-backend",
+  "version": "1.0.0",
+  "description": "Serverless Backend Proxy for DARKALLEY AI Director",
+  "main": "api/director.js",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^32.0.0"
+  }
+}

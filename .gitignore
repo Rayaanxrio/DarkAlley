@@ -1,0 +1,108 @@
+# ==============================================================================
+# PROFESSIONAL GITIGNORE FOR DARK ALLEY (FLUTTER CLIENT + NODE.JS BACKEND)
+# ==============================================================================
+
+# --- OS / System Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- IDEs and Editors ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+*.sublime-project
+*.sublime-workspace
+.history/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# --- Flutter / Dart Build & Dependency Artifacts ---
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+doc/api/
+
+# --- Android Build Artifacts ---
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/local.properties
+android/key.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+
+# --- iOS/macOS Build Artifacts ---
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/.last_build_id
+macos/Flutter/Generated.xcconfig
+macos/Flutter/flutter_export_environment.sh
+Pods/
+CocoaPods.podfile.state
+*.xcworkspace
+!ios/*.xcworkspace
+!macos/*.xcworkspace
+
+# --- Desktop (Windows/Linux) Build Artifacts ---
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+
+# --- Node.js / Backend (Vercel) ---
+node_modules/
+**/node_modules/
+.vercel/
+**/.vercel/
+backend/.vercel/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- Environment Variables & Secrets (CRITICAL SECURITY) ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+backend/.env.local
+backend/.env.*
+**/backend/.env*
+*.env*
+!*.env.example
+
+# --- Compiled Files and Logs ---
+*.log
+*.class
+*.pyc
+*.exe
+*.dll
+*.so
+*.dylib
+app.*.symbols
+app.*.map.json
+
+# --- AI Assistant / Antigravity Logs ---
+antigravity_logs/
+
